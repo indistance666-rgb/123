@@ -1,0 +1,30 @@
+{
+  "title": "我的 PHP 图文单页",
+  "subtitle": "先把可用版本跑起来，再逐步增强功能",
+  "description": "一个支持锚点导航与基础 SEO 的 PHP 图文单页模板。",
+  "base_url": "http://127.0.0.1:8080",
+  "og_image": "https://picsum.photos/seed/php-og/1200/630",
+  "sections": [
+    {
+      "id": "features",
+      "heading": "模块化内容",
+      "text": "页面内容由 content.json 管理。\n后续我们可以接入后台发布系统。",
+      "image": "https://picsum.photos/seed/php-card-1/700/420",
+      "alt": "内容模块示例"
+    },
+    {
+      "id": "responsive",
+      "heading": "移动端优先",
+      "text": "当前样式支持响应式布局。\n第二阶段新增了锚点导航与基础 SEO。",
+      "image": "https://picsum.photos/seed/php-card-2/700/420",
+      "alt": "响应式布局示例"
+    },
+    {
+      "id": "seo",
+      "heading": "基础 SEO",
+      "text": "现已支持 description、canonical、Open Graph 基础字段。\n后续可继续加结构化数据与站点地图。",
+      "image": "https://picsum.photos/seed/php-card-3/700/420",
+      "alt": "SEO 配置示例"
+    }
+  ]
+}
